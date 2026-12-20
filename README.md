@@ -76,10 +76,19 @@ SQL Concepts‌ను తెలుగులో, English Technical Terms‌తో
 
 మన Learning Resources‌ను చూడండి:
 
-- 📺 **YouTube Channel:** [TeluguSQLGuy](https://www.youtube.com/@TeluguSQLGuy)
-- ▶️ **SQL Learning Playlist:** [SQL Tutorials చూడండి](https://youtube.com/playlist?list=PLdCdJZHFtupE&si=Pq3jKJWQ3_65YmlT)
-- 💻 **Instagram SQL Series:** [Instagram_SQL_Series Repository](https://github.com/TeluguSQLGuy/Instagram_SQL_Series)
-- 🧩 **LeetCode SQL Solutions:** [ఈ Repositoryలో Problems చూడండి](https://github.com/TeluguSQLGuy/Leetcode)
+## 📋 Solved LeetCode Problems & Video Walkthroughs
+
+| # | Problem Name | Key Concept | SQL Solution | Video & Notes |
+| :---: | :--- | :--- | :---: | :---: |
+| 175 | Combine Two Tables | `LEFT JOIN` | [View SQL](./LeetCode_175_Combine_Two_Tables.sql) | [▶️ YouTube](https://youtube.com) |
+| 176 | Second Highest Salary | `MAX()` / Subquery | [View SQL](./LeetCode_176_Second_Highest_Salary.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
+| 177 | Nth Highest Salary | `DENSE_RANK()` / Function | [View SQL](./LeetCode_177_Nth_Highest_Salary.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
+| 178 | Rank Scores | `DENSE_RANK()` | [View SQL](./LeetCode_178_Rank_Scores.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
+| 180 | Consecutive Numbers | `LAG()` Window Function | [View SQL](./LeetCode_180_Consecutive_Numbers.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
+| 181 | Employees Earning More Than Managers | `SELF JOIN` | [View SQL](./LeetCode_181_Employees_Earning_More_Than_Managers.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
+| 182 | Duplicate Emails | `GROUP BY` / `ROW_NUMBER()` | [View SQL](./LeetCode_182_Duplicate_Emails.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
+| 183 | Customers Who Never Order | `LEFT JOIN` / `NOT EXISTS` | [View SQL](./LeetCode_183_Customers_Who_Never_Order.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
+
 
 మన Learning Approach‌లో Simple Explanations, Practical Examples మరియు Hands-on SQL Practice‌కు ప్రాధాన్యత ఇస్తాం.
 
