@@ -47,7 +47,7 @@ SQL Concepts‌ను తెలుగులో, English Technical Terms‌తో
 | # | Problem Name | Key Concept | SQL Solution | Video & Notes |
 | :---: | :--- | :--- | :---: | :---: |
 | 175 | Combine Two Tables | `LEFT JOIN` | [View SQL](./LeetCode_175_Combine_Two_Tables.sql) | [▶️ YouTube](https://youtube.com) |
-| 176 | Second Highest Salary | `MAX()` / Subquery | [View SQL](./LeetCode_176_Second_Highest_Salary.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
+| 176 | Second Highest Salary | `MAX()` / Subquery | [View SQL](./LeetCode_176_Second_Highest_Salary.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://telugusqlguy.blogspot.com/2026/12/leetcode-183-customers-who-never-order.html) |
 | 177 | Nth Highest Salary | `DENSE_RANK()` / Function | [View SQL](./LeetCode_177_Nth_Highest_Salary.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
 | 178 | Rank Scores | `DENSE_RANK()` | [View SQL](./LeetCode_178_Rank_Scores.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
 | 180 | Consecutive Numbers | `LAG()` Window Function | [View SQL](./LeetCode_180_Consecutive_Numbers.sql) | [▶️ YouTube](https://youtube.com) • [📝 Blog](https://blogspot.com) |
